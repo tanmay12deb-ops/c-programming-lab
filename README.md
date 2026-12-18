@@ -1,6 +1,6 @@
 # 💻 C Programming Lab — Semester 1
 
-A collection of foundational C programs written during my first semester of college, covering basic arithmetic, operators, and number manipulation.
+A collection of foundational C programs written during my first semester of college, covering basic arithmetic, operators, conditional logic, loops, and pattern printing.
 
 ## 📂 List of Programs
 
@@ -16,6 +16,16 @@ A collection of foundational C programs written during my first semester of coll
 | 08 | [`08_reverse_number.c`](./08_reverse_number.c) | Reverses the digits of an entered number. |
 | 09 | [`09_palindrome_check.c`](./09_palindrome_check.c) | Checks whether a given number is a palindrome. |
 | 10 | [`10_interchange_digits.c`](./10_interchange_digits.c) | Swaps/interchanges specific digits of a number. |
+| 11 | [`ArmstrongNumbers.c`](./ArmstrongNumbers.c) | Checks or generates Armstrong numbers within a range. |
+| 12 | [`Display.c`](./Display.c) | Displays formatted output values or sequences. |
+| 13 | [`Divisible.c`](./Divisible.c) | Checks divisibility conditions for given numbers. |
+| 14 | [`MOperations.c`](./MOperations.c) | Performs multiple menu-driven or mathematical operations. |
+| 15 | [`NegativeNumber.c`](./NegativeNumber.c) | Checks or processes negative numbers from user input. |
+| 16 | [`Pattern.c`](./Pattern.c) | Prints star or number patterns using nested loops. |
+| 17 | [`PerfectNumber.c`](./PerfectNumber.c) | Checks whether a given number is a perfect number. |
+| 18 | [`Repeat.c`](./Repeat.c) | Demonstrates loop repetition and iterative logic. |
+| 19 | [`Skipping.c`](./Skipping.c) | Demonstrates skipping iterations using `continue` or step increments. |
+| 20 | [`TwoPositiveIntegers.c`](./TwoPositiveIntegers.c) | Performs operations or comparisons on two positive integers. |
 
 ## ⚙️ How to Compile & Run
 
